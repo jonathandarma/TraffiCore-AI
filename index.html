@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TraffiCore AI Flask</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Spatio-Temporal Traffic Intelligence</p>
+        <h1>TraffiCore AI</h1>
+        <p class="subtitle">Predict Traffic. Prevent Accidents. Save Lives.</p>
+      </div>
+      <button id="runForecast">Run Forecast</button>
+    </header>
+
+    <main class="layout">
+      <section class="panel controls">
+        <h2>Forecast Control</h2>
+        <label>
+          Road Segment
+          <select id="roadSelect"></select>
+        </label>
+        <label>
+          Horizon
+          <select id="horizon">
+            <option value="15">15 minutes</option>
+            <option value="30" selected>30 minutes</option>
+            <option value="60">60 minutes</option>
+          </select>
+        </label>
+        <label>
+          Scenario
+          <select id="scenario">
+            <option value="normal">Normal</option>
+            <option value="heavy_rain">Heavy Rain</option>
+            <option value="big_event">Big Event</option>
+            <option value="road_closed">Road Closed</option>
+            <option value="volume_spike">Volume Spike</option>
+          </select>
+        </label>
+        <button class="secondary" id="runSimulation">Run Scenario Simulation</button>
+
+        <h2>STGNN Dataset</h2>
+        <div id="graphMeta" class="meta"></div>
+
+        <h2>Latest Observation</h2>
+        <div id="latest" class="meta"></div>
+      </section>
+
+      <section class="content">
+        <div class="metrics">
+          <article class="metric">
+            <span>Predicted Speed</span>
+            <strong id="speed">-</strong>
+          </article>
+          <article class="metric">
+            <span>Predicted Volume</span>
+            <strong id="volume">-</strong>
+          </article>
+          <article class="metric">
+            <span>Density</span>
+            <strong id="density">-</strong>
+          </article>
+          <article class="metric">
+            <span>Accident Risk</span>
+            <strong id="risk">-</strong>
+          </article>
+        </div>
+
+        <section class="panel">
+          <div class="decision-head">
+            <div>
+              <p class="eyebrow">Forecast Result</p>
+              <h2 id="roadName">Choose a road and run forecast</h2>
+            </div>
+            <span id="congestionBadge" class="badge">waiting</span>
+          </div>
+          <p id="summary">The Flask dashboard will call the REST API and render model output here.</p>
+        </section>
+
+        <section class="grid">
+          <article class="panel">
+            <h2>Explainable AI</h2>
+            <div id="xai"></div>
+          </article>
+          <article class="panel">
+            <h2>Recommendations</h2>
+            <ul id="recommendations"></ul>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
+

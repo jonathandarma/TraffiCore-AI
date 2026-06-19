@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: trafficore-ai-flask
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: TRAFFICORE_DATA_DIR
+        value: /app/data
+

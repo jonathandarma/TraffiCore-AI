@@ -1,0 +1,6 @@
+accident_id,segment_id,timestamp,severity,casualties,notes
+ACC-001,JKT-002,2026-05-12T18:20:00,high,2,Rear-end collision during rain
+ACC-002,JKT-001,2026-05-20T08:05:00,medium,1,Motorcycle crash at intersection
+ACC-003,BDG-001,2026-05-27T19:15:00,medium,1,Low visibility and dense traffic
+ACC-004,SBY-001,2026-06-02T17:40:00,low,0,Minor collision at curve
+

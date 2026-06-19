@@ -1,0 +1,10 @@
+segment_id,road_name,city,road_type,length_m,maxspeed_kmh,lanes,has_curve,has_intersection,latitude,longitude
+JKT-001,Jalan Jenderal Sudirman,Jakarta,arterial,1250,50,4,false,true,-6.21462,106.81714
+JKT-002,Jalan Gatot Subroto,Jakarta,arterial,1800,60,4,true,true,-6.23528,106.82710
+JKT-003,Jalan MH Thamrin,Jakarta,arterial,950,50,4,false,true,-6.19445,106.82292
+JKT-004,Jalan HR Rasuna Said,Jakarta,arterial,1600,50,3,true,true,-6.22321,106.83235
+JKT-005,Jalan Tol Dalam Kota,Jakarta,toll,2400,80,4,false,false,-6.20111,106.84513
+BDG-001,Jalan Asia Afrika,Bandung,arterial,900,40,2,false,true,-6.92197,107.60708
+SBY-001,Jalan Ahmad Yani,Surabaya,arterial,2100,50,3,true,true,-7.32258,112.73112
+YGY-001,Jalan Malioboro,Yogyakarta,collector,850,30,2,false,true,-7.79263,110.36584
+
